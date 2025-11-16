@@ -1,0 +1,51 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+*.env
+
+# macOS
+.DS_Store
+
+# PyCharm
+.idea/
+*.iml
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+
+# Logs
+*.log
+
+# Docker
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Byte-compiled
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+
+# Coverage / Test
+htmlcov/
+.coverage
+.tox/
+
+# Node (in case you add frontend later)
+node_modules/
+
+# Local environment variables
+.env
